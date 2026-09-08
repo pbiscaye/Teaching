@@ -401,6 +401,7 @@ This document provides a selection of links to useful resources for various aspe
 * **Non-Standard Errors & Clustering:**
     * [World Bank Blog: New Wisdom on Clustering](https://blogs.worldbank.org/impactevaluations/when-should-you-cluster-standard-errors-new-wisdom-econometrics-oracle).
     * [LOST Stats: Non-standard Errors Guide](https://lost-stats.github.io/Model_Estimation/Statistical_Inference/Nonstandard_Errors/nonstandard_errors.html).
+* **Attrition:** [Approaches to testing from Jacobus Cilliers](https://blogs.worldbank.org/en/impactevaluations/you-are-not-testing-for-attrition-correctly--guest-post-by-jacob)
 
 [🔝 Back to Top](#-table-of-contents)
 
