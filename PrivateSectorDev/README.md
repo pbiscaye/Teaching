@@ -9,11 +9,11 @@ This site contains material for my microeconomics of development theory and appl
 - [Sign-up](https://docs.google.com/spreadsheets/d/1xmp0FmxZwdwzWKsHwBrq2eaNjy9Le6jpAGSmz2Sj0mQ/edit?usp=sharing) for paper presentations
 
 **Course outline**
-1. Introduction and motivation
+1. Introduction and motivation: markets and misallocation
 2. Household production, markets, and separation
 3. Risk and uncertainty
-4. Technology adoption
+4. Technology adoption, learning, and networks
 5. Credit, capital, and firm growth
-6. Labor markets and unemployment
+6. Labor markets, rationing, and unemployment
 7. Businesses, entrepreneurs, and training
 
